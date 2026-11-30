@@ -4,14 +4,40 @@
     Author     : angel
 --%>
 
+<%@page import="br.com.dao.ProdutoDao"%>
+<%@page import="br.com.model.Produto"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>JSP Page</title>
+        <title>Seleção por id</title>
     </head>
     <body>
-        <h1>Hello World!</h1>
+        
+        <% 
+        
+            Long id = Long.parseLong(request.getParameter("id_produto"));
+            
+            Produto p = new Produto();
+            
+            ProdutoDao pDao = new ProdutoDao();
+            p = pDao.selecionarPorId(id);
+            
+            if(p != null){%>
+                <!-- mostrar informações do produto aqui!!!!!-->
+                <p>produto encontrado: <%=p.getNome()%></p>
+                
+            <%}else {%>
+            
+                <p>produto não encontrado!</p>
+                
+            <%}
+                
+
+
+        
+        %>
+        
     </body>
 </html>

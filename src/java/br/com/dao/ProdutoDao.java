@@ -51,6 +51,57 @@ public class ProdutoDao {
         
     }
     
+    public Produto selecionarPorId(Long id)throws ClassNotFoundException{
+        
+        Connection conexao = null;
+        
+        try{
+            conexao = ConectaBanco.conectar();
+            String sql = "SELECT * FROM produto where id=?";
+            
+            PreparedStatement comando = conexao.prepareStatement(sql);
+            comando.setLong(1, id);
+            
+            ResultSet rs = comando.executeQuery();
+            
+            Produto p;
+            
+            if(rs.next()){
+                p = new Produto();
+                p.setId(rs.getLong("id"));
+                p.setId_fornecedor(rs.getLong("id_fornecedor"));
+                p.setCodigo_barras(rs.getString("codigo_barras"));
+                p.setNome(rs.getString("nome"));
+                p.setCategoria(rs.getString("categoria"));
+                p.setQuantidade(rs.getInt("quantidade"));
+                p.setEstoque_minimo(rs.getInt("estoque_minimo"));
+                p.setPreco_custo(rs.getDouble("preco_custo"));
+                p.setPreco_venda(rs.getDouble("preco_venda"));
+                p.setStatus(rs.getString("status"));
+                
+                
+            }else{
+                return null;
+            }
+            
+            comando.close();
+            rs.close();
+            conexao.close();
+            
+            return p;
+            
+            
+        }catch ( SQLException ex){
+            
+            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
+            //return null;
+        }
+        
+    }
+        
+        
+        
+        
     
     
     
