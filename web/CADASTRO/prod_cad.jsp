@@ -39,9 +39,9 @@
 
             ProdutoDao pDao = new ProdutoDao();
             if(pDao.adicionarProduto(p)){%> 
-                <br><p> produto cadastrado com sucesso!</p></br>
+                <br><p> produto cadastrado com sucesso!</p>
             <%} else{%>
-                <br><p> produto não cadastrado!</p></br>
+                <br><p> produto não cadastrado!</p>
             <%
 
             }
