@@ -4,6 +4,7 @@
     Author     : angel
 --%>
 
+<%@page import="br.com.dao.ProdutoDao"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
@@ -12,6 +13,22 @@
         <title>JSP Page</title>
     </head>
     <body>
-        <h1>Hello World!</h1>
+        
+        <% 
+           
+            Long id = Long.parseLong(request.getParameter("id_produto"));
+            
+            ProdutoDao pDao = new ProdutoDao();
+            
+            if(pDao.removerPorId(id)){
+                out.println("produto removido com sucesso!!!");
+            }else{
+                out.println("produto inexistente!");
+            }
+            
+            
+        %>
+        
+        
     </body>
 </html>

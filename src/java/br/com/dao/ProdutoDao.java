@@ -52,6 +52,37 @@ public class ProdutoDao {
         
     }
     
+    public boolean removerPorId(Long id) throws ClassNotFoundException{
+        Connection conexao = null;
+        
+        try{
+            conexao = ConectaBanco.conectar();
+            String sql = "DELETE FROM produto where id=?";
+            
+            PreparedStatement comando = conexao.prepareStatement(sql);
+            comando.setLong(1, id);
+            
+            
+            int resposta = comando.executeUpdate();
+          
+            
+            comando.close();
+            conexao.close();
+            
+            if(resposta == 1){
+                return true;
+            }
+            return false;
+
+            
+            
+        }catch ( SQLException ex){
+            
+            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
+            //return false;
+        }
+    }
+    
     public Produto selecionarPorId(Long id)throws ClassNotFoundException{
         
         Connection conexao = null;
