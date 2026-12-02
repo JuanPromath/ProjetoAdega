@@ -52,6 +52,45 @@ public class ProdutoDao {
         
     }
     
+        public boolean atualizarProduto(Produto p) throws ClassNotFoundException{
+        
+        Connection conexao = null;
+        
+        try{
+            
+            conexao = ConectaBanco.conectar();
+            String sql = "update produto SET id_fornecedor = ?, codigo_barras = ?, nome = ?, categoria = ?, quantidade = ?, estoque_minimo = ?, "
+                    + "preco_custo = ?, preco_venda = ?, status = ? WHERE id = ? ";
+            
+            PreparedStatement comando = conexao.prepareStatement(sql);
+            
+            comando.setLong(1, p.getId_fornecedor());
+            comando.setString(2, p.getCodigo_barras());
+            comando.setString(3, p.getNome());
+            comando.setString(4, p.getCategoria());
+            comando.setInt(5, p.getQuantidade());
+            comando.setInt(6, p.getEstoque_minimo());
+            comando.setDouble(7, p.getPreco_custo());
+            comando.setDouble(8, p.getPreco_venda());
+            comando.setString(9, p.getStatus());
+            comando.setLong(10, p.getId());
+            
+            comando.executeUpdate();
+            comando.close();
+            conexao.close();
+            
+            return true;
+            
+            
+        } catch(SQLException ex){
+            System.out.println("ERRO - SQL: " + ex);
+            throw new RuntimeException(ex);
+            //return false;
+        }
+        
+        
+    }
+    
     public boolean removerPorId(Long id) throws ClassNotFoundException{
         Connection conexao = null;
         
