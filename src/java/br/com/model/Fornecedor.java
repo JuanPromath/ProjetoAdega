@@ -19,6 +19,7 @@ public class Fornecedor {
     private String telefone;
     private String email;
     private String cidade;
+    private String endereco;
     private Date data_cadastro;
     private boolean Status;
     
@@ -96,6 +97,14 @@ public class Fornecedor {
 
     public void setStatus(boolean Status) {
         this.Status = Status;
+    }
+
+    public String getEndereco() {
+        return endereco;
+    }
+
+    public void setEndereco(String endereco) {
+        this.endereco = endereco;
     }
     
     

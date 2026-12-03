@@ -18,7 +18,7 @@ import java.util.ArrayList;
 public class ClienteDao {
     
     
-    public boolean adicionarCliente(Cliente p) throws ClassNotFoundException{
+    public boolean adicionarCliente(Cliente c) throws ClassNotFoundException{
         
         Connection conexao = null;
         
@@ -46,7 +46,7 @@ public class ClienteDao {
         
     }
     
-    public boolean atualizarCliente(Cliente p) throws ClassNotFoundException{
+    public boolean atualizarCliente(Cliente c) throws ClassNotFoundException{
         
         Connection conexao = null;
         
