@@ -31,6 +31,22 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
             margin: 10px auto 0 auto;
             border-radius: 2px;
         }
+
+        /* Estilização personalizada para os alertas no tema escuro */
+        .alert-custom-success {
+            background-color: rgba(16, 185, 129, 0.15);
+            border: 1px solid #10b981;
+            color: #6ee7b7;
+        }
+        .alert-custom-danger {
+            background-color: rgba(244, 63, 94, 0.15);
+            border: 1px solid #f43f5e;
+            color: #fda4af;
+        }
+        /* Ajusta o botão de fechar para o tema escuro */
+        .alert .btn-close {
+            filter: invert(1);
+        }
     </style>
 </head>
 <body class="min-vh-100 d-flex justify-content-center align-items-center py-4 px-2" style="background-color: #0f172a;">
@@ -41,6 +57,27 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
             
             <h2 class="title-underline text-center h4 fw-bold text-white mb-4">Cadastro de Cliente</h2>
             
+            <%-- Bloco JSP: Captura o parâmetro 'status' e exibe o alerta estilizado --%>
+            <%
+                String status = request.getParameter("status"); 
+
+                if ("sucesso".equals(status)) {
+            %>
+                <div class="alert alert-custom-success alert-dismissible fade show mb-4 shadow-sm" role="alert">
+                    <strong>✓ Sucesso!</strong> Cliente cadastrado com sucesso no sistema.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+                </div>
+            <%
+                } else if ("erro".equals(status)) {
+            %>
+                <div class="alert alert-custom-danger alert-dismissible fade show mb-4 shadow-sm" role="alert">
+                    <strong>✕ Erro!</strong> Não foi possível cadastrar o cliente. Verifique os dados e tente novamente.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+                </div>
+            <%
+                }
+            %>
+
             <form action="cli_cad.jsp" method="post">
                 <div class="row g-3">
                     
@@ -50,7 +87,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
                         <input type="text" class="form-control bg-dark text-white border-secondary" id="nome_completo" name="nome_completo" maxlength="100" required>
                     </div>
 
-                    <!-- CPF e Data de Nascimento (Divididos em 2 colunas no desktop) -->
+                    <!-- CPF e Data de Nascimento -->
                     <div class="col-md-6">
                         <label for="cpf" class="form-label text-secondary small">CPF:</label>
                         <input type="text" class="form-control bg-dark text-white border-secondary" id="cpf" name="cpf" maxlength="14" placeholder="000.000.000-00" required>
