@@ -19,7 +19,7 @@
     </head>
     <body>
         <div class="container">
-            <h2>Controle de Produtos (CRTL)</h2>
+            <h2>feedback (CRTL)</h2>
             <%
                 request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"
 
