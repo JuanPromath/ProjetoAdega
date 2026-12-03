@@ -4,66 +4,123 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to c
 Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
 -->
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro de Produto</title>
-    <link rel="stylesheet" href="ca_fo_pro.css">
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Estilização do tema escuro da adega */
+        .btn-purple {
+            background-color: #c084fc;
+            color: #0f172a;
+            font-weight: 600;
+        }
+        .btn-purple:hover {
+            background-color: #a855f7;
+            color: #ffffff;
+        }
+        h2.title-underline::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #c084fc;
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+    </style>
 </head>
-<body>
-    <h2>Cadastro de Produto</h2>
-    <form action="prod_cad.jsp" method="post">
-        <p>
-            <label for="id_fornecedor">ID do Fornecedor (FK):</label><br>
-            <input type="number" id="id_fornecedor" name="id_fornecedor" required>
-        </p>
-        <p>
-            <label for="codigo_barras">Código de Barras (EAN):</label><br>
-            <input type="text" id="codigo_barras" name="codigo_barras" maxlength="30" required>
-        </p>
-        <p>
-            <label for="nome_produto">Nome do Produto:</label><br>
-            <input type="text" id="nome_produto" name="nome_produto" maxlength="100" required>
-        </p>
-        <p>
-            <label for="categoria">Categoria:</label><br>
-            <select id="categoria" name="categoria" required>
-                <option value="">Selecione...</option>
-                <option value="Vinhos">Vinhos</option>
-                <option value="Cervejas">Cervejas</option>
-                <option value="Destilados">Destilados</option>
-                <option value="Gelo">Gelo</option>
-                <option value="Sem Álcool">Sem Álcool</option>
-            </select>
-        </p>
-        <p>
-            <label for="quantidade_estoque">Quantidade em Estoque:</label><br>
-            <input type="number" id="quantidade_estoque" name="quantidade_estoque" min="0" required>
-        </p>
-        <p>
-            <label for="estoque_minimo">Estoque Mínimo:</label><br>
-            <input type="number" id="estoque_minimo" name="estoque_minimo" min="0" required>
-        </p>
-        <p>
-            <label for="preco_custo">Preço de Custo (R$):</label><br>
-            <input type="number" step="0.01" id="preco_custo" name="preco_custo" required>
-        </p>
-        <p>
-            <label for="preco_venda">Preço de Venda (R$):</label><br>
-            <input type="number" step="0.01" id="preco_venda" name="preco_venda" required>
-        </p>
-        <p>
-            <label for="status_ativo">Status:</label><br>
-            <select id="status_ativo" name="status_ativo" required>
-                <option value="1">1 - Ativo</option>
-                <option value="0">0 - Inativo</option>
-            </select>
-        </p>
+<body class="min-vh-100 d-flex justify-content-center align-items-center py-4 px-2" style="background-color: #0f172a;">
 
-        <button type="submit">Cadastrar Produto</button>
-        <button type="reset">Limpar</button>
-    </form>
-    <br>
-    <a href="../index.html">Voltar ao Menu Principal</a>
+    <!-- Container do Card -->
+    <div class="card shadow-lg p-3 p-md-4" style="max-width: 680px; width: 100%; background-color: #1e293b; border-color: #475569;">
+        <div class="card-body">
+            
+            <h2 class="title-underline text-center h4 fw-bold text-white mb-4">Cadastro de Produto</h2>
+            
+            <form action="prod_cad.jsp" method="post">
+                <div class="row g-3">
+                    
+                    <!-- ID Fornecedor e Código de Barras -->
+                    <div class="col-md-6">
+                        <label for="id_fornecedor" class="form-label text-secondary small">ID do Fornecedor (FK):</label>
+                        <input type="number" class="form-control bg-dark text-white border-secondary" id="id_fornecedor" name="id_fornecedor" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="codigo_barras" class="form-label text-secondary small">Código de Barras (EAN):</label>
+                        <input type="text" class="form-control bg-dark text-white border-secondary" id="codigo_barras" name="codigo_barras" maxlength="30" required>
+                    </div>
+
+                    <!-- Nome do Produto -->
+                    <div class="col-12">
+                        <label for="nome_produto" class="form-label text-secondary small">Nome do Produto:</label>
+                        <input type="text" class="form-control bg-dark text-white border-secondary" id="nome_produto" name="nome_produto" maxlength="100" required>
+                    </div>
+
+                    <!-- Categoria e Status -->
+                    <div class="col-md-6">
+                        <label for="categoria" class="form-label text-secondary small">Categoria:</label>
+                        <select class="form-select bg-dark text-white border-secondary" id="categoria" name="categoria" required>
+                            <option value="">Selecione...</option>
+                            <option value="Vinhos">Vinhos</option>
+                            <option value="Cervejas">Cervejas</option>
+                            <option value="Destilados">Destilados</option>
+                            <option value="Gelo">Gelo</option>
+                            <option value="Sem Álcool">Sem Álcool</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="status_ativo" class="form-label text-secondary small">Status:</label>
+                        <select class="form-select bg-dark text-white border-secondary" id="status_ativo" name="status_ativo" required>
+                            <option value="1">1 - Ativo</option>
+                            <option value="0">0 - Inativo</option>
+                        </select>
+                    </div>
+
+                    <!-- Quantidade em Estoque e Estoque Mínimo -->
+                    <div class="col-md-6">
+                        <label for="quantidade_estoque" class="form-label text-secondary small">Quantidade em Estoque:</label>
+                        <input type="number" class="form-control bg-dark text-white border-secondary" id="quantidade_estoque" name="quantidade_estoque" min="0" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="estoque_minimo" class="form-label text-secondary small">Estoque Mínimo:</label>
+                        <input type="number" class="form-control bg-dark text-white border-secondary" id="estoque_minimo" name="estoque_minimo" min="0" required>
+                    </div>
+
+                    <!-- Preço de Custo e Preço de Venda -->
+                    <div class="col-md-6">
+                        <label for="preco_custo" class="form-label text-secondary small">Preço de Custo (R$):</label>
+                        <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" id="preco_custo" name="preco_custo" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="preco_venda" class="form-label text-secondary small">Preço de Venda (R$):</label>
+                        <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" id="preco_venda" name="preco_venda" required>
+                    </div>
+
+                    <!-- Grupo de Botões -->
+                    <div class="col-12 d-flex gap-3 mt-4">
+                        <button type="submit" class="btn btn-purple flex-grow-1 py-2">Cadastrar Produto</button>
+                        <button type="reset" class="btn btn-outline-secondary flex-grow-1 py-2">Limpar</button>
+                    </div>
+
+                </div>
+            </form>
+            
+            <div class="text-center mt-4">
+                <a href="../index.html" class="text-decoration-none text-secondary small">← Voltar ao Menu Principal</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
