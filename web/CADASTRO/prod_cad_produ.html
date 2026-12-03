@@ -31,16 +31,6 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
             margin: 10px auto 0 auto;
             border-radius: 2px;
         }
-
-        /* Estilização da caixa onde a resposta do JSP aparece */
-        .box-resposta {
-            width: 100%;
-            height: 50px;
-            border: 1px solid #334155;
-            border-radius: 8px;
-            background-color: #0f172a;
-            color-scheme: dark;
-        }
     </style>
 </head>
 <body class="min-vh-100 d-flex justify-content-center align-items-center py-4 px-2" style="background-color: #0f172a;">
@@ -51,11 +41,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
             
             <h2 class="title-underline text-center h4 fw-bold text-white mb-4">Cadastro de Produto</h2>
             
-            <!-- Caixa que exibe a mensagem de resposta -->
-            <iframe name="frame_mensagem" class="box-resposta mb-3"></iframe>
-
-            <!-- O target="frame_mensagem" envia a resposta do prod_cad.jsp para a caixa acima -->
-            <form action="prod_cad.jsp" method="post" target="frame_mensagem">
+            <!-- Formulário padrão enviando diretamente para o JSP -->
+            <form action="prod_cad.jsp" method="post">
                 <div class="row g-3">
                     
                     <!-- ID Fornecedor e Código de Barras -->
@@ -137,4 +124,5 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
     <!-- Bootstrap 5 JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+</html>
 </html>
