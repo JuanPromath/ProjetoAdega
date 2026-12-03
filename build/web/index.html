@@ -1,22 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Painel Principal - Adega</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Estilização do tema escuro da adega */
+        .btn-purple {
+            background-color: #c084fc;
+            color: #18092b;
+            font-weight: 700;
+        }
+        .btn-purple:hover {
+            background-color: #a855f7;
+            color: #ffffff;
+        }
+        .btn-menu {
+            background-color: #283447;
+            color: #ffffff;
+            border: 1px solid #334155;
+            transition: all 0.2s ease-in-out;
+        }
+        .btn-menu:hover {
+            background-color: #334155;
+            border-color: #c084fc;
+            color: #ffffff;
+            transform: translateX(3px);
+        }
+        h2.title-underline::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #c084fc;
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+    </style>
 </head>
-<body>
-    
-    <nav>
+<body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">
 
-        <a href="CADASTRO/prod_cad_produ.html">Cadastrar produto</a>
-        <a href="CONSULTAR/index.html"> Consultar produto por id</a>
-        <a href="CONSULTAR/prod_cons_geral_lista.jsp"> Consultar lista geral de produtos</a>
-        <a href="EXCLUIR/index.html">deletar produto</a>
-        <a href="ALTERAR/index.html">Atualizar produto</a>
-        
-    </nav>
+    <!-- Container do Card Centralizado -->
+    <div class="card shadow-lg p-3 p-md-4" style="max-width: 520px; width: 100%; background-color: #192231; border-color: #232d3f;">
+        <div class="card-body">
+            
+            <h2 class="title-underline text-center h4 fw-bold text-white mb-4">Sistema de Gestão - Adega</h2>
+            
+            <nav class="d-flex flex-column gap-2">
+                
+                <!-- Seção Cadastros -->
+                <small class="text-secondary fw-bold text-uppercase mt-2">Cadastros</small>
+                <a href="CADASTRO/prod_cad_cli.html" class="btn btn-menu text-start py-2.5 px-3">
+                    Cadastrar Cliente
+                </a>
+                <a href="CADASTRO/prod_cad_forn.html" class="btn btn-menu text-start py-2.5 px-3">
+                    Cadastrar Fornecedor
+                </a>
+                <a href="CADASTRO/prod_cad_produ.html" class="btn btn-menu text-start py-2.5 px-3">
+                    Cadastrar Produto
+                </a>
 
+                <!-- Seção Consultas -->
+                <small class="text-secondary fw-bold text-uppercase mt-3">Consultas & Relatórios</small>
+                <a href="CONSULTAR/lista_produto.html" class="btn btn-menu text-start py-2.5 px-3">
+                    Consultar Produto por ID
+                </a>
+                <a href="CONSULTAR/prod_cons_geral_lista.jsp" class="btn btn-menu text-start py-2.5 px-3">
+                    Consultar Lista Geral de Produtos
+                </a>
 
+                <!-- Seção Gestão / Operações -->
+                <small class="text-secondary fw-bold text-uppercase mt-3">Operações de Estoque</small>
+                <a href="ALTERAR/prod_editar.html" class="btn btn-menu text-start py-2.5 px-3">
+                    Atualizar Produto
+                </a>
+                <a href="EXCLUIR/prod_excluir.html" class="btn btn-outline-danger text-start py-2.5 px-3 mt-1">
+                    Deletar Produto
+                </a>
+                
+            </nav>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
