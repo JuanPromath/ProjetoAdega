@@ -10,33 +10,24 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
-import java.sql.Date;
 
 /**
  *
  * @author Luidge
  */
 public class FornecedorDao {
-    public boolean adicionarFornecedor(Fornecedor f) throws ClassNotFoundException{
+    public boolean adicionarCliente(Fornecedor f) throws ClassNotFoundException{
         
         Connection conexao = null;
         
         try{
             
             conexao = ConectaBanco.conectar();
-            String sql = "insert into Fornecedor ( razao_social, nome_fantasia,cnpj,telefone, email,endereco,cidade,data_cadastro,status_ativo)"
-                    + "VALUES(?,?,?,?,?,?,?,?,?)";
+            String sql = "";
             
             PreparedStatement comando = conexao.prepareStatement(sql);
-            comando.setString(1, f.getRazao_social());
-            comando.setString(2,f.getNome_fantasia());
-            comando.setString(3,f.getCnpj());
-            comando.setString(4, f.getTelefone());
-            comando.setString(5, f.getEmail());
-            comando.setString(6, f.getEndereco());
-            comando.setString(7, f.getCidade());
-            comando.setBoolean(9, f.isStatus());
-            comando.setDate(8, (Date)f.getData_cadastro());
+            
+     
             
             comando.executeUpdate();
             comando.close();
@@ -53,7 +44,7 @@ public class FornecedorDao {
         
     }
     
-    public boolean atualizarFornecedor(Fornecedor f) throws ClassNotFoundException{
+    public boolean atualizarCliente(Fornecedor f) throws ClassNotFoundException{
         
         Connection conexao = null;
         
