@@ -82,7 +82,7 @@
 
                 <div class="d-flex gap-2">
                     <a href="cli_cad.html" class="btn btn-purple flex-grow-1 py-2">Novo Cadastro</a>
-                    <a href="../index.html" class="btn btn-outline-secondary flex-grow-1 py-2">Menu Principal</a>
+                    <a href="../../index.html" class="btn btn-outline-secondary flex-grow-1 py-2">Menu Principal</a>
                 </div>
 
             </div>

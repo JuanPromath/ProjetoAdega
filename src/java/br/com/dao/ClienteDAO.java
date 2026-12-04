@@ -44,7 +44,8 @@ public class ClienteDAO {
         }
         catch (SQLException ex) {
             System.out.println("Erro - SQL: " + ex);
-            return false;
+            throw new RuntimeException(ex);
+            //return false;
         }        
     }
     

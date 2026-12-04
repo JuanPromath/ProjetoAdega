@@ -73,7 +73,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 420px; width: 100%; background-color: #192231; border-color: #232d3f;">
                     <h4 class="text-white fw-bold mb-3">Cliente alterado com sucesso!</h4>
                     <p class="text-secondary small mb-4">As informações foram atualizadas na base de dados.</p>
-                    <a href="cli_ed.jsp" class="btn btn-purple w-100 py-2">OK</a>
+                    <a href="cli_cons_id_alt.jsp" class="btn btn-purple w-100 py-2">OK</a>
                 </div>
         <%
             } else {
@@ -81,7 +81,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 420px; width: 100%; background-color: #192231; border-color: #232d3f;">
                     <h4 class="text-danger fw-bold mb-3">Erro ao alterar cliente!</h4>
                     <p class="text-secondary small mb-4">Não foi possível atualizar o registro.</p>
-                    <a href="cli_ed.jsp" class="btn btn-outline-secondary w-100 py-2">Voltar</a>
+                    <a href="cli_cons_id_alt.jsp" class="btn btn-outline-secondary w-100 py-2">Voltar</a>
                 </div>
         <%
             }

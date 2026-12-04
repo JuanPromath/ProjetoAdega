@@ -20,7 +20,7 @@ public class ConectaBanco{
             conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/adegaData", "root", "");// realiza a conexão a base de dados adegaData
         } catch( Exception ex){
             System.out.println("Erro de conexão: " + ex);
-            //throw new RuntimeException(ex);
+            throw new RuntimeException(ex);
         }
         
         return conn;

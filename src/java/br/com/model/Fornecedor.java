@@ -22,7 +22,6 @@ public class Fornecedor {
     private String endereco;
     private Date data_cadastro;
     private boolean Status;
-    
     public Fornecedor(){
         
     }
