@@ -1,7 +1,7 @@
 <%-- 
     Document   : prod_cons_id
     Created on : 28 de nov. de 2026, 23:08:08
-    Author     : angel
+    Author     : Juan Pablo
 --%>
 
 <%@page import="br.com.dao.ProdutoDao"%>
@@ -13,7 +13,6 @@
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <title>Detalhes do Produto</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <!-- Referência ao arquivo geral.css localizado na raiz das Web Pages -->
         <link href="../../cadastro.css" rel="stylesheet" type="text/css"/>        
     </head>
     <body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">

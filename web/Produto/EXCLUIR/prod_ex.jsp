@@ -1,7 +1,7 @@
 <%-- 
     Document   : prod_ex
     Created on : 28 de nov. de 2026, 23:04:02
-    Author     : angel
+    Author     : Juan Pablo
 --%>
 
 <%@page import="br.com.dao.ProdutoDao"%>

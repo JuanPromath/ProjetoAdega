@@ -1,7 +1,7 @@
 <%-- 
     Document   : prod_cons_id_alt
     Created on : 28 de nov. de 2026, 23:06:12
-    Author     : angel
+    Author     : Juan Pablo
 --%>
 
 <%@page import="br.com.model.Produto"%>
@@ -125,7 +125,11 @@
                 
             <%}else {%>
             
-                <p>produto não encontrado!</p>
+                <div class="card shadow-lg p-4 text-center" style="max-width: 400px; width: 100%; background-color: #1e293b; border-color: #475569;">
+                    <h4 class="text-danger fw-bold mb-3">Produto não encontrado!</h4>
+                    <p class="text-secondary small mb-4">O ID informado não existe no banco de dados.</p>
+                    <a href="index.html" class="btn btn-purple">Tentar Novamente</a>
+                </div>
                 
             <%}
            

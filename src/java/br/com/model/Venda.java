@@ -6,7 +6,7 @@ package br.com.model;
 
 /**
  *
- * @author Juan
+ * @author Juan Pablo
  */
 public class Venda {
     

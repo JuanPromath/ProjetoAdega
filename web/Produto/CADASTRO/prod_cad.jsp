@@ -1,7 +1,7 @@
 <%-- 
     Document   : prod_cad
     Created on : 29 de nov. de 2026, 10:22:19
-    Author     : Juan
+    Author     : Juan Pablo
 --%>
 
 <%@page import="br.com.dao.ProdutoDao"%>

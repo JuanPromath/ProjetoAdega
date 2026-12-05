@@ -11,7 +11,7 @@ import java.sql.SQLException;
 
 /**
  *
- * @author Juan
+ * @author Juan Pablo
  */
 public class VendaDao {
     

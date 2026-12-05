@@ -1,7 +1,7 @@
 <%-- 
     Document   : con_cad_ven
     Created on : 5 de dez. de 2026, 13:20:09
-    Author     : Juan
+    Author     : Juan Pablo
 --%>
 
 <%@page import="br.com.model.Cliente"%>

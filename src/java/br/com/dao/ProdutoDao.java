@@ -9,7 +9,7 @@ import java.sql.*;
 import java.util.ArrayList;
 /**
  *
- * @author Juan
+ * @author Juan Pablo
  */
 public class ProdutoDao {
     
@@ -84,8 +84,7 @@ public class ProdutoDao {
             
         } catch(SQLException ex){
             System.out.println("ERRO - SQL: " + ex);
-            throw new RuntimeException(ex);
-            //return false;
+            return false;
         }
         
         
@@ -117,8 +116,8 @@ public class ProdutoDao {
             
         }catch ( SQLException ex){
             
-            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
-            //return false;
+            System.out.println("ERRO - SQL: " + ex);
+            return false;
         }
     }
     
@@ -164,8 +163,8 @@ public class ProdutoDao {
             
         }catch ( SQLException ex){
             
-            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
-            //return null;
+            System.out.println("ERRO - SQL: " + ex);
+            return null;
         }
         
     }
@@ -210,8 +209,8 @@ public class ProdutoDao {
             
         }catch ( SQLException ex){
             
-            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
-            //return null;
+            System.out.println("ERRO - SQL: " + ex);
+            return null;
         }
         
     }

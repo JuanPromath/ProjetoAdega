@@ -1,7 +1,7 @@
 <%-- 
     Document   : prod_cons_geral_lista
     Created on : 1 de dez. de 2026, 16:51:22
-    Author     : Juan
+    Author     : Juan Pablo
 --%>
 
 <%@page import="br.com.dao.ProdutoDao"%>
