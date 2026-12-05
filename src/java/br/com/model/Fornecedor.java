@@ -8,7 +8,7 @@ import java.util.Date;
 
 /**
  *
- * @author Juan
+ * @author Luidge Henrrique
  */
 public class Fornecedor {
     
