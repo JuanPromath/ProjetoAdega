@@ -14,7 +14,7 @@
         <title>Detalhes do Produto</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
         <!-- Referência ao arquivo geral.css localizado na raiz das Web Pages -->
-        <link href="../../feedback.css" rel="stylesheet" type="text/css"/>        
+        <link href="../../cadastro.css" rel="stylesheet" type="text/css"/>        
     </head>
     <body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">
   
