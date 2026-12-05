@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_cons_id
     Created on : 3 de dez. de 2026
-    Author     : Juan Pablo
+    Author     : Luidge Henrrique
 --%>
 <%@page import="br.com.dao.FornecedorDao"%>
 <%@page import="br.com.model.Fornecedor"%>

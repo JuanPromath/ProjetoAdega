@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_cons_geral
     Created on : 3 de dez. de 2026
-    Author     : Luige
+    Author     : Luidge Henrrique
 --%>
 <%@page import="java.util.ArrayList"%>
 <%@page import="br.com.model.Fornecedor"%>

@@ -14,7 +14,7 @@ import java.sql.Date;
 
 /**
  *
- * @author Luidge
+ * @author Luidge Henrrique 
  */
 public class FornecedorDao {
     public boolean adicionarFornecedor(Fornecedor f) throws ClassNotFoundException{
@@ -48,8 +48,7 @@ public class FornecedorDao {
             
         } catch(SQLException ex){
             System.out.println("ERRO - SQL: " + ex);
-            throw new RuntimeException(ex);
-            //return false;
+            return false;
         }
         
         
@@ -88,8 +87,7 @@ public class FornecedorDao {
             
         } catch(SQLException ex){
             System.out.println("ERRO - SQL: " + ex);
-            throw new RuntimeException(ex);
-            //return false;
+            return false;
         }
         
         
@@ -121,8 +119,8 @@ public class FornecedorDao {
             
         }catch ( SQLException ex){
             
-            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
-            //return false;
+            System.out.println("ERRO - SQL: " + ex);
+            return false;
         }
     }
     
@@ -168,8 +166,8 @@ public class FornecedorDao {
             
         }catch ( SQLException ex){
             
-            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
-            //return null;
+            System.out.println("ERRO - SQL: " + ex);
+            return null;
         }
         
     }
@@ -215,8 +213,8 @@ public class FornecedorDao {
             
         }catch ( SQLException ex){
             
-            throw new RuntimeException(ex);// lança uma exceção que aparece no navegador caso ocorra um erro sql.
-            //return null;
+            System.out.println("ERRO - SQL: " + ex);
+            return null;
         }
         
     }
