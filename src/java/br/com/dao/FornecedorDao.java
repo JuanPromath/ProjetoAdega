@@ -62,10 +62,22 @@ public class FornecedorDao {
         try{
             
             conexao = ConectaBanco.conectar();
-            String sql = "";
+            String sql = "UPDATE fornecedor set razao_social = ?, nome_fantasia = ?, cnpj = ?,telefone = ?, email = ?"
+                    + ",endereco = ?, cidade = ?,data_cadastro = ?, bairro = ? where id_fornecedor = ?";
+           
             
             PreparedStatement comando = conexao.prepareStatement(sql);
             
+            comando.setString(1, f.getRazao_social());
+            comando.setString(2, f.getNome_fantasia());
+            comando.setString(3, f.getCnpj());
+            comando.setString(4, f.getTelefone());
+            comando.setString(5, f.getEmail());
+            comando.setString(6, f.getEndereco());
+            comando.setString(7, f.getCidade());
+            comando.setDate(8, new java.sql.Date(f.getData_cadastro().getTime()));
+            comando.setString(9, f.getBairro());
+            comando.setLong(10, f.getId());
             
             comando.executeUpdate();
             comando.close();
