@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_exc
     Created on : 3 de dez. de 2026
-    Author     : angel
+    Author     : Nicolas Farias
 --%>
 <%@page import="br.com.dao.ClienteDAO"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>

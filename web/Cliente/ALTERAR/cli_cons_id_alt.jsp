@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_cons_id_alt
     Created on : 3 de dez. de 2026
-    Author     : angel
+    Author     : Nicolas Farias
 --%>
 <%@page import="java.text.SimpleDateFormat"%>
 <%@page import="br.com.dao.ClienteDAO"%>
@@ -21,7 +21,7 @@
         <% 
             long id = Long.parseLong(request.getParameter("id"));
             ClienteDAO cDao = new ClienteDAO();
-            Cliente c = cDao.consultarId(id);
+            Cliente c = cDao.selecionarPorId(id);
             
             String dataNascFormatada = "";
             String dataCadFormatada = "";

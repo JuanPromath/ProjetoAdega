@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_cons_id
     Created on : 3 de dez. de 2026
-    Author     : angel
+    Author     : Nicolas Farias
 --%>
 <%@page import="java.text.SimpleDateFormat"%>
 <%@page import="br.com.model.Cliente"%>
@@ -26,7 +26,7 @@
                 try {
                     long id = Long.parseLong(idParam.trim());
                     ClienteDAO cDao = new ClienteDAO();
-                    c = cDao.consultarId(id);
+                    c = cDao.selecionarPorId(id);
                 } catch (Exception e) {
                     c = null;
                 }

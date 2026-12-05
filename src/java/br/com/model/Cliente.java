@@ -2,6 +2,11 @@ package br.com.model;
 
 import java.util.Date;
 
+/**
+ *
+ * @author Nicolas Farias
+ */
+
 public class Cliente {
     //Atributos
     private long id;

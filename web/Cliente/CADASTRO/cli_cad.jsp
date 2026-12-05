@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_cad
     Created on : 3 de dez. de 2026
-    Author     : angel
+    Author     : Nicolas Farias
 --%>
 <%@page import="java.text.SimpleDateFormat"%>
 <%@page import="java.util.Date"%>

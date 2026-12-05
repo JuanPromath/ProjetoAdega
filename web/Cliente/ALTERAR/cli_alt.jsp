@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_alt
     Created on : 3 de dez. de 2026
-    Author     : angel
+    Author     : Nicolas Farias
 --%>
 <%@page import="java.text.SimpleDateFormat"%>
 <%@page import="java.util.Date"%>
@@ -15,9 +15,10 @@
         <title>Alterar Cliente</title>
         <!-- Bootstrap 5 CSS via CDN -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <<link rel="stylesheet" href="../../cadastro.css"/>
+        <link rel="stylesheet" href="../../cadastro.css"/>
     </head>
     <body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">
+        
         <%
             request.setCharacterEncoding("UTF-8");
 
@@ -56,14 +57,14 @@
             }
 
             ClienteDAO cDao = new ClienteDAO();
-            boolean status = cDao.alterar(c);
+            boolean status = cDao.atualizarCliente(c);
 
             if (status) {
         %>
                 <div class="card shadow-lg p-4 text-center" style="max-width: 420px; width: 100%; background-color: #192231; border-color: #232d3f;">
                     <h4 class="text-white fw-bold mb-3">Cliente alterado com sucesso!</h4>
                     <p class="text-secondary small mb-4">As informações foram atualizadas na base de dados.</p>
-                    <a href="cli_cons_id_alt.jsp" class="btn btn-purple w-100 py-2">OK</a>
+                    <a href="index.html" class="btn btn-purple w-100 py-2">OK</a>
                 </div>
         <%
             } else {
@@ -71,7 +72,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 420px; width: 100%; background-color: #192231; border-color: #232d3f;">
                     <h4 class="text-danger fw-bold mb-3">Erro ao alterar cliente!</h4>
                     <p class="text-secondary small mb-4">Não foi possível atualizar o registro.</p>
-                    <a href="cli_cons_id_alt.jsp" class="btn btn-outline-secondary w-100 py-2">Voltar</a>
+                    <a href="cli_cons_id_alt.jsp?id=<%= c.getId()%>" class="btn btn-outline-secondary w-100 py-2">Voltar</a>
                 </div>
         <%
             }

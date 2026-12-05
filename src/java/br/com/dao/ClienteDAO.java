@@ -5,6 +5,11 @@ import java.sql.*;
 import java.util.List;
 import java.util.ArrayList;
 
+/**
+ *
+ * @author Nicolas Farias
+ */
+
 public class ClienteDAO {
 
     // + cadastrar( Cliente p_cli ): boolean
@@ -44,13 +49,12 @@ public class ClienteDAO {
         }
         catch (SQLException ex) {
             System.out.println("Erro - SQL: " + ex);
-            throw new RuntimeException(ex);
-            //return false;
+            return false;
         }        
     }
-    
-    // + consultarId( long p_id ): Cliente
-    public Cliente consultarId(long p_id) throws ClassNotFoundException {
+
+    // Método alternativo de busca por id mantido para compatibilidade com o JSP
+    public Cliente selecionarPorId(long p_id) throws ClassNotFoundException {
         Connection conexao = null;
         
         try {
@@ -83,12 +87,7 @@ public class ClienteDAO {
         catch (SQLException ex) {
             System.out.println("Erro - SQL: " + ex);            
             return null;
-        }         
-    }
-
-    // Método alternativo de busca por id mantido para compatibilidade com o JSP
-    public Cliente selecionarPorId(long p_id) throws ClassNotFoundException {
-        return consultarId(p_id);
+        }       
     }
 
     // + excluir( long p_id ): boolean
@@ -111,14 +110,13 @@ public class ClienteDAO {
             }           
         }
         catch (SQLException ex) {
-            //System.out.println("Erro - SQL: " + ex);
-            throw new RuntimeException(ex);
-            //return false;
+            System.out.println("Erro - SQL: " + ex);
+            return false;
         }        
     }
-    
-    // + alterar( Cliente p_cli ): boolean
-    public boolean alterar(Cliente p_cli) throws ClassNotFoundException {        
+
+    // Método alternativo de atualização mantido para compatibilidade com o JSP
+    public boolean atualizarCliente(Cliente p_cli) throws ClassNotFoundException {
         Connection conexao = null;
         
         try {
@@ -162,11 +160,6 @@ public class ClienteDAO {
             System.out.println("Erro - SQL: " + ex);
             return false;
         }        
-    }
-
-    // Método alternativo de atualização mantido para compatibilidade com o JSP
-    public boolean atualizarCliente(Cliente p_cli) throws ClassNotFoundException {
-        return alterar(p_cli);
     }
     
     // + consultaGeral( ): List
