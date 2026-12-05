@@ -88,7 +88,7 @@ public class FornecedorDao {
         
         try{
             conexao = ConectaBanco.conectar();
-            String sql = "";
+            String sql = "DELETE FROM fornecedor where id_fornecedor = ?";
             
             PreparedStatement comando = conexao.prepareStatement(sql);
             comando.setLong(1, id);
