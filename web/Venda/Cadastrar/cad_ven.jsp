@@ -42,7 +42,7 @@
                     
                     if(v.getQuantidade() > p.getQuantidade()){
                         out.println("<h4 class='text-danger text-center fw-bold mb-3'>Venda NÃO realizada! Estoque excedido</h4>");
-                    }else if(vDao.adicionarProduto(v) == true){
+                    }else if(vDao.adicionarVenda(v) == true){
                         p.setQuantidade(p.getQuantidade() - v.getQuantidade());
                         pDao.atualizarProduto(p);
                         out.println("<h4 class='text-white text-center fw-bold mb-3'>Venda realizada com sucesso!!!</h4>");

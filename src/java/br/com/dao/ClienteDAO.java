@@ -54,7 +54,7 @@ public class ClienteDAO {
     }
 
     // Método alternativo de busca por id mantido para compatibilidade com o JSP
-    public Cliente selecionarPorId(long p_id) throws ClassNotFoundException {
+    public Cliente selecionarPorId(long c_id) throws ClassNotFoundException {
         Connection conexao = null;
         
         try {
@@ -62,7 +62,7 @@ public class ClienteDAO {
             String sql = "SELECT * FROM cliente WHERE id_cliente = ?";
             
             PreparedStatement pstm = conexao.prepareStatement(sql);
-            pstm.setLong(1, p_id);            
+            pstm.setLong(1, c_id);            
             ResultSet rs = pstm.executeQuery(); // SELECT
             
             Cliente cli = new Cliente();
@@ -91,7 +91,7 @@ public class ClienteDAO {
     }
 
     // + excluir( long p_id ): boolean
-    public boolean excluir(long p_id) throws ClassNotFoundException {        
+    public boolean excluir(long c_id) throws ClassNotFoundException {        
         Connection conexao = null;
         
         try {
@@ -99,7 +99,7 @@ public class ClienteDAO {
             String sql = "DELETE FROM cliente WHERE id_cliente = ?";
             
             PreparedStatement pstm = conexao.prepareStatement(sql);
-            pstm.setLong(1, p_id);
+            pstm.setLong(1, c_id);
             int resp = pstm.executeUpdate(); // Insert, Update, Delete
             pstm.close();
             

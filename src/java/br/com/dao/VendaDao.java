@@ -15,7 +15,7 @@ import java.sql.SQLException;
  */
 public class VendaDao {
     
-     public boolean adicionarProduto(Venda v) throws ClassNotFoundException{
+     public boolean adicionarVenda(Venda v) throws ClassNotFoundException{
         
         Connection conexao = null;
         
