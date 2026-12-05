@@ -37,7 +37,7 @@
             status = "nao_encontrado";
         }else if(quantidade > p.getQuantidade()){
             status = "estoque_negativo";
-        }else if(quantidade >= p.getEstoque_minimo()){
+        }else if(p.getQuantidade() - quantidade <= p.getEstoque_minimo()){
             status = "estoque_minimo";
         }
         
@@ -55,7 +55,7 @@
             <div class="card shadow-lg p-3 p-md-4" style="max-width: 680px; width: 100%; background-color: #1e293b; border-color: #475569;">
                 <div class="card-body">
 
-                    <h2 class="title-underline text-center h4 fw-bold text-white mb-4">Cadastro de Produto</h2>
+                    <h2 class="title-underline text-center h4 fw-bold text-white mb-4">Lançamento de Venda</h2>
                     
                     <%if(status.equals("estoque_negativo")) {%> 
                         <h4 class='text-danger text-center fw-bold mb-3'>Quantidade excedeu o estoque: <%= p.getQuantidade() %>!!!</h4>

@@ -88,7 +88,7 @@
                 <div class="card shadow-lg p-5 text-center mx-auto" style="max-width: 450px; background-color: #1e293b; border-color: #475569;">
                     <h4 class="text-warning fw-bold mb-3">Nenhum cliente cadastrado!</h4>
                     <p class="text-secondary small mb-4">Não existem registros salvos no banco de dados.</p>
-                    <a href="../CADASTRO/cli_cad.html" class="btn btn-purple">Cadastrar Primeiro Cliente</a>
+                    <a href="../CADASTRO/" class="btn btn-purple">Cadastrar Primeiro Cliente</a>
                 </div>
                 
             <% } %>
