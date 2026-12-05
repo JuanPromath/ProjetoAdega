@@ -75,7 +75,9 @@ public class ClienteDAO {
                 cli.setData_cadastro(rs.getDate("data_cadastro"));
             }
             
-            pstm.close();            
+            pstm.close();
+            rs.close();
+            conexao.close();
             return cli;
         }
         catch (SQLException ex) {

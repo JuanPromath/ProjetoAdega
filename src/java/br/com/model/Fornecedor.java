@@ -19,9 +19,9 @@ public class Fornecedor {
     private String telefone;
     private String email;
     private String cidade;
+    private String bairro;
     private String endereco;
     private Date data_cadastro;
-    private boolean Status;
     public Fornecedor(){
         
     }
@@ -90,14 +90,14 @@ public class Fornecedor {
         this.data_cadastro = data_cadastro;
     }
 
-    public boolean isStatus() {
-        return Status;
+    public String getBairro() {
+        return bairro;
     }
 
-    public void setStatus(boolean Status) {
-        this.Status = Status;
+    public void setBairro(String bairro) {
+        this.bairro = bairro;
     }
-
+    
     public String getEndereco() {
         return endereco;
     }

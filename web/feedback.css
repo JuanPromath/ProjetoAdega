@@ -1,0 +1,18 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 4 de dez. de 2026, 14:17:55
+    Author     : Nicolas Farias
+*/
+
+.btn-purple {
+    background-color: #c084fc;
+    color: #18092b;
+    font-weight: 700;
+}
+.btn-purple:hover {
+    background-color: #a855f7;
+    color: #ffffff;
+}

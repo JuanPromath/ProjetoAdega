@@ -24,7 +24,7 @@ public class FornecedorDao {
         try{
             
             conexao = ConectaBanco.conectar();
-            String sql = "insert into fornecedores ( razao_social, nome_fantasia,cnpj,telefone, email,endereco,cidade,data_cadastro,status_ativo)"
+            String sql = "insert into fornecedor ( razao_social, nome_fantasia,cnpj,telefone, email,endereco,cidade,data_cadastro,bairro)"
                     + "VALUES(?,?,?,?,?,?,?,?,?)";
             
             PreparedStatement comando = conexao.prepareStatement(sql);
@@ -36,7 +36,7 @@ public class FornecedorDao {
             comando.setString(6, f.getEndereco());
             comando.setString(7, f.getCidade());
             comando.setDate(8, (Date)f.getData_cadastro());
-            comando.setBoolean(9, f.isStatus());
+            comando.setString(9, f.getBairro());
             
             
             comando.executeUpdate();
@@ -120,18 +120,27 @@ public class FornecedorDao {
         
         try{
             conexao = ConectaBanco.conectar();
-            String sql = "";
+            String sql = "SELECT * FROM fornecedor where id_fornecedor = ?";
             
             PreparedStatement comando = conexao.prepareStatement(sql);
             comando.setLong(1, id);
             
             ResultSet rs = comando.executeQuery();
             
-            Fornecedor p;
+            Fornecedor f;
             
             if(rs.next()){
-                p = new Fornecedor();
-
+                f = new Fornecedor();
+                f.setId(rs.getLong("id_fornecedor"));
+                f.setRazao_social(rs.getString("razao_social"));
+                f.setNome_fantasia(rs.getString("nome_fantasia"));
+                f.setCnpj(rs.getString("cnpj"));
+                f.setTelefone(rs.getString("telefone"));
+                f.setEmail(rs.getString("email"));
+                f.setEndereco(rs.getString("endereco"));
+                f.setBairro(rs.getString("bairro"));
+                f.setCidade(rs.getString("cidade"));
+                f.setData_cadastro(rs.getDate("data_cadastro"));
                 
                 
             }else{
@@ -142,7 +151,7 @@ public class FornecedorDao {
             rs.close();
             conexao.close();
             
-            return p;
+            return f;
             
             
         }catch ( SQLException ex){
