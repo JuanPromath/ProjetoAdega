@@ -168,18 +168,29 @@ public class FornecedorDao {
         
         try{
             conexao = ConectaBanco.conectar();
-            String sql = "";
+            String sql = "SELECT * FROM fornecedor";
             
             PreparedStatement comando = conexao.prepareStatement(sql);
             
             ResultSet rs = comando.executeQuery();
             
-            ArrayList<Fornecedor> produtos = new ArrayList<Fornecedor>();
+            ArrayList<Fornecedor> fornecedores = new ArrayList<Fornecedor>();
             
             while(rs.next()){
-                Fornecedor p = new Fornecedor();
+                Fornecedor f = new Fornecedor();
                 
-                produtos.add(p);
+                f.setId(rs.getLong("id_fornecedor"));
+                f.setRazao_social(rs.getString("razao_social"));
+                f.setNome_fantasia(rs.getString("nome_fantasia"));
+                f.setCnpj(rs.getString("cnpj"));
+                f.setTelefone(rs.getString("telefone"));
+                f.setEmail(rs.getString("email"));
+                f.setEndereco(rs.getString("endereco"));
+                f.setBairro(rs.getString("bairro"));
+                f.setCidade(rs.getString("cidade"));
+                f.setData_cadastro(rs.getDate("data_cadastro"));
+                
+                fornecedores.add(f);
                 
             }
             
@@ -187,7 +198,7 @@ public class FornecedorDao {
             rs.close();
             conexao.close();
             
-            return produtos;
+            return fornecedores;
             
             
         }catch ( SQLException ex){

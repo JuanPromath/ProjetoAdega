@@ -105,7 +105,7 @@
                 <div>
                     <h2 class="title-underline text-start h3 fw-bold text-white m-0">Clientes Cadastrados</h2>
                 </div>
-                <a href="../index.html" class="btn btn-outline-secondary">← Voltar ao Menu</a>
+                <a href="../../index.html" class="btn btn-outline-secondary">← Voltar ao Menu</a>
             </div>
 
             <%
