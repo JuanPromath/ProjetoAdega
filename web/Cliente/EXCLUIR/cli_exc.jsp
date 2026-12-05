@@ -38,7 +38,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 420px; width: 100%; background-color: #192231; border-color: #232d3f;">
                     <h4 class="text-white fw-bold mb-3">Cliente excluído com sucesso!</h4>
                     <p class="text-secondary small mb-4">O registro ID #<%= id %> foi removido do banco de dados.</p>
-                    <a href="cli_exc.html" class="btn btn-purple w-100 py-2">OK</a>
+                    <a href="index.html" class="btn btn-purple w-100 py-2">OK</a>
                 </div>
         <%
             } else {
@@ -46,7 +46,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 420px; width: 100%; background-color: #192231; border-color: #232d3f;">
                     <h4 class="text-danger fw-bold mb-3">Erro ao excluir cliente!</h4>
                     <p class="text-secondary small mb-4">O ID informado não existe na base de dados ou nenhum ID foi fornecido.</p>
-                    <a href="cli_exc.html" class="btn btn-outline-secondary w-100 py-2">Voltar</a>
+                    <a href="index.html" class="btn btn-outline-secondary w-100 py-2">Voltar</a>
                 </div>
         <%
             }

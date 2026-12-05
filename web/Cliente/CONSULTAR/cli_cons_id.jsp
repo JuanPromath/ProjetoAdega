@@ -57,7 +57,7 @@
                         </div>
 
                         <div class="d-flex gap-2">
-                            <a href="cli_cons_id.html" class="btn btn-purple flex-grow-1 py-2">Nova Consulta</a>
+                            <a href="index.html" class="btn btn-purple flex-grow-1 py-2">Nova Consulta</a>
                             <a href="../../index.html" class="btn btn-outline-secondary flex-grow-1 py-2">Menu Principal</a>
                         </div>
 
@@ -69,7 +69,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 400px; width: 100%; background-color: #1e293b; border-color: #475569;">
                     <h4 class="text-danger fw-bold mb-3">Cliente não encontrado!</h4>
                     <p class="text-secondary small mb-4">O ID informado não existe na base de dados.</p>
-                    <a href="cli_cons_id.html" class="btn btn-purple">Tentar Novamente</a>
+                    <a href="index.html" class="btn btn-purple">Tentar Novamente</a>
                 </div>
                 
             <% } %>
