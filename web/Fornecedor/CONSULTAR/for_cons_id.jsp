@@ -12,7 +12,7 @@
 <html lang="pt-br" data-bs-theme="dark">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Detalhes do Cliente</title>
+        <title>Detalhes do Fornecedor</title>
         <!-- Bootstrap 5 CSS via CDN -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
         <style>
