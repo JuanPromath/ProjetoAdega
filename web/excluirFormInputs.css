@@ -1,0 +1,27 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 5 de dez. de 2026, 07:20:05
+    Author     : Juan
+*/
+.btn-danger-custom {
+    background-color: #ef4444;
+    color: #ffffff;
+    font-weight: 700;
+    border: none;
+}
+.btn-danger-custom:hover {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+h2.title-underline::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: #ef4444;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}

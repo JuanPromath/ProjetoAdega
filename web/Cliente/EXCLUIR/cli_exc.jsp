@@ -12,17 +12,7 @@
         <title>Status da Exclusão</title>
         <!-- Bootstrap 5 CSS via CDN -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <style>
-            .btn-purple {
-                background-color: #c084fc;
-                color: #18092b;
-                font-weight: 700;
-            }
-            .btn-purple:hover {
-                background-color: #a855f7;
-                color: #ffffff;
-            }
-        </style>
+        <link href="../../cadastro.css" rel="stylesheet" type="text/css"/>
     </head>
     <body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">
         
