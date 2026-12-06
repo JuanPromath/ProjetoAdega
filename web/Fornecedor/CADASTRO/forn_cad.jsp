@@ -15,7 +15,7 @@
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <title>Status do Cadastro</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link href="../../cadastro.css" rel="stylesheet">
+        <link href="../../feedback.css" rel="stylesheet">
     </head>
     <body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">
 
@@ -24,7 +24,8 @@
                 
                 <%
                     request.setCharacterEncoding("UTF-8"); // Encoding "UTF-8"
-
+                    
+                    // Instância da classe Fornecedor (Entrada de Dados)
                     Fornecedor f = new Fornecedor();
                     f.setRazao_social(request.getParameter("razao_social"));
                     f.setNome_fantasia(request.getParameter("nome_fantasia"));

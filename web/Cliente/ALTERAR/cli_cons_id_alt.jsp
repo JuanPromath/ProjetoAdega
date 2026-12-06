@@ -14,7 +14,7 @@
         <title>Editar Cliente</title>
         <!-- Bootstrap 5 CSS via CDN -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="../../formulariosInput.css"/>
+        <link rel="stylesheet" href="../../geralMain.css"/>
     </head>
     <body class="min-vh-100 d-flex justify-content-center align-items-center p-3" style="background-color: #0b0f19;">
         
@@ -116,7 +116,7 @@
                 <div class="card shadow-lg p-4 text-center" style="max-width: 400px; width: 100%; background-color: #1e293b; border-color: #475569;">
                     <h4 class="text-danger fw-bold mb-3">Cliente não encontrado!</h4>
                     <p class="text-secondary small mb-4">O ID informado não existe no banco de dados.</p>
-                    <a href="cli_ed.jsp" class="btn btn-purple">Tentar Novamente</a>
+                    <a href="../ALTERAR/index.html" class="btn btn-purple">Tentar Novamente</a>
                 </div>
                 
             <% } %>
