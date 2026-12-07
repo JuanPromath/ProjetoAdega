@@ -1,7 +1,7 @@
 <%-- 
     Document   : cli_cons_id_alt
     Created on : 3 de dez. de 2026
-    Author     : angel
+    Author     : Luidge Henrrique
 --%>
 <%@page import="br.com.model.Fornecedor"%>
 <%@page import="br.com.dao.FornecedorDao"%>
