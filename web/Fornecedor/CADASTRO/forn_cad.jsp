@@ -26,7 +26,7 @@
                     request.setCharacterEncoding("UTF-8"); // Encoding "UTF-8"
                     
                     // Instância da classe Fornecedor (Entrada de Dados)
-                    Fornecedor f = new Fornecedor();
+                    Fornecedor f = new Fornecedor();// popula a instância f com os parametros passados na requisição
                     f.setRazao_social(request.getParameter("razao_social"));
                     f.setNome_fantasia(request.getParameter("nome_fantasia"));
                     f.setCnpj(request.getParameter("cnpj"));
@@ -36,19 +36,19 @@
                     f.setCidade(request.getParameter("cidade"));
                     f.setData_cadastro(Date.valueOf(request.getParameter("data_cadastro")));
                     f.setBairro(request.getParameter("bairro"));
-                    FornecedorDao fdao = new FornecedorDao();
+                    FornecedorDao fdao = new FornecedorDao();//classe que interage com BD
                     
-                    if(fdao.adicionarFornecedor(f) == true){
+                    if(fdao.adicionarFornecedor(f) == true){//chama o método que cadastra o fornecedor no BD, e informa com a validação se a operação foi bem sucedida ou não
                         out.println("<h4 class='text-white text-center fw-bold mb-3'>Fornecedor inserido com sucesso!!!</h4>");
                     }else{
                         out.println("<h4 class='text-danger text-center fw-bold mb-3'>Fornecedor NÃO cadastrado!</h4>");
                     }
 
                     // Saída / Processamento
-                    SimpleDateFormat sdfExibicao = new SimpleDateFormat("dd/MM/yyyy");
-                    String dataCadastroFormatada = (f.getData_cadastro() != null) ? sdfExibicao.format(f.getData_cadastro()) : "";
+                    SimpleDateFormat sdfExibicao = new SimpleDateFormat("dd/MM/yyyy");// instancia um formatador no padrão de datas tradicional
+                    String dataCadastroFormatada = (f.getData_cadastro() != null) ? sdfExibicao.format(f.getData_cadastro()) : "";// transforma a data de cadastro se ela existir em string
                 %>
-
+                <!-- exibição dos dados passados -->
                 <div class="bg-dark p-3 rounded text-white small mb-4 border border-secondary">
                     <p class="mb-1"><b>Razão Social...:</b> <%= f.getRazao_social() %></p>
                     <p class="mb-1"><b>Nome Fantasia...:</b> <%= f.getNome_fantasia() %></p>

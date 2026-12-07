@@ -93,7 +93,8 @@
 
                             <div class="col-md-6">
                                 <label for="preco_venda" class="form-label text-secondary small">Preço de Venda (R$):</label>
-                                <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" id="preco_venda" value="<%=preco_venda%>" name="preco_venda" required>
+                                <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" id="preco_venda" 
+                                       value="<%=preco_venda%>" name="preco_venda" required>
                             </div>
                             
                             <div class="col-md-12">

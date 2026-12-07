@@ -52,13 +52,15 @@
 
                                 <div class="col-md-6">
                                     <label for="codigo_barras" class="form-label text-secondary small">Código de Barras (EAN):</label>
-                                    <input type="text" class="form-control bg-dark text-white border-secondary" id="codigo_barras" name="codigo_barras" maxlength="30" value="<%=p.getCodigo_barras() %>"required>
+                                    <input type="text" class="form-control bg-dark text-white border-secondary" id="codigo_barras" name="codigo_barras" maxlength="30" 
+                                    value="<%=p.getCodigo_barras() %>"required>
                                 </div>
 
                                 <!-- Nome do Produto -->
                                 <div class="col-12">
                                     <label for="nome_produto" class="form-label text-secondary small">Nome do Produto:</label>
-                                    <input type="text" class="form-control bg-dark text-white border-secondary" id="nome_produto" name="nome_produto" maxlength="100" value="<%=p.getNome() %>" required>
+                                    <input type="text" class="form-control bg-dark text-white border-secondary" id="nome_produto" name="nome_produto" 
+                                    maxlength="100" value="<%=p.getNome() %>" required>
                                 </div>
 
                                 <!-- Categoria e Status -->
@@ -85,23 +87,27 @@
                                 <!-- Quantidade em Estoque e Estoque Mínimo -->
                                 <div class="col-md-6">
                                     <label for="quantidade_estoque" class="form-label text-secondary small">Quantidade em Estoque:</label>
-                                    <input type="number" class="form-control bg-dark text-white border-secondary" id="quantidade_estoque" name="quantidade_estoque" min="0" value="<%=p.getQuantidade()%>" required>
+                                    <input type="number" class="form-control bg-dark text-white border-secondary" id="quantidade_estoque" 
+                                           name="quantidade_estoque" min="0" value="<%=p.getQuantidade()%>" required>
                                 </div>
 
                                 <div class="col-md-6">
                                     <label for="estoque_minimo" class="form-label text-secondary small">Estoque Mínimo:</label>
-                                    <input type="number" class="form-control bg-dark text-white border-secondary" id="estoque_minimo" name="estoque_minimo" min="0" value="<%=p.getEstoque_minimo()%>" required>
+                                    <input type="number" class="form-control bg-dark text-white border-secondary" 
+                                           id="estoque_minimo" name="estoque_minimo" min="0" value="<%=p.getEstoque_minimo()%>" required>
                                 </div>
 
                                 <!-- Preço de Custo e Preço de Venda -->
                                 <div class="col-md-6">
                                     <label for="preco_custo" class="form-label text-secondary small">Preço de Custo (R$):</label>
-                                    <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" id="preco_custo" name="preco_custo" value="<%=p.getPreco_custo()%>" required>
+                                    <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" 
+                                           id="preco_custo" name="preco_custo" value="<%=p.getPreco_custo()%>" required>
                                 </div>
 
                                 <div class="col-md-6">
                                     <label for="preco_venda" class="form-label text-secondary small">Preço de Venda (R$):</label>
-                                    <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" id="preco_venda" name="preco_venda" value="<%=p.getPreco_venda()%>" required>
+                                    <input type="number" step="0.01" class="form-control bg-dark text-white border-secondary" 
+                                           id="preco_venda" name="preco_venda" value="<%=p.getPreco_venda()%>" required>
                                 </div>
 
                                 <!-- Grupo de Botões -->

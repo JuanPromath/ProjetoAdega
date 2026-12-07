@@ -53,7 +53,8 @@
                                 <!-- 2. Nome Completo -->
                                 <div class="col-12">
                                     <label for="nome_completo" class="form-label text-secondary small">Nome Completo:</label>
-                                    <input type="text" class="form-control bg-dark text-white border-secondary" id="nome_completo" name="nome_completo" maxlength="100" value="<%= c.getNome_completo() %>" required>
+                                    <input type="text" class="form-control bg-dark text-white border-secondary" id="nome_completo" name="nome_completo" maxlength="100" 
+                                    value="<%= c.getNome_completo() %>" required>
                                 </div>
 
                                 <!-- 3. CPF & 4. Data de Nascimento -->
